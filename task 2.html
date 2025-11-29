@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="This is Task 2 HTML file">
+    <title>Task 2</title>
+</head>
+<body>
+    <h1>Basic HTML Form Elements</h1>
+    <form>
+        <div>
+            <h2>Personal Information</h2>
+            <label>Name(Text)</label>
+            <input type="text" required>
+        </div>
+        <br>
+        <hr>
+        <div>
+            <h2>Contact & Security</h2>
+            <label>Email:</label>
+            <input type="email" required>
+            <br><br>
+            <label>Password:</label>
+            <input type="password" required>
+        </div>
+        <hr>
+        <div>
+            <h2>Preferences</h2>
+            <label>Favorite Color:</label>
+            <input type="color">
+        </div>
+        <hr>
+        <div>
+            <h2>Range & Options</h2>
+            <label>Volume (Range 0-100):</label>
+            <input type="range" min="0" max="100">
+            <br><br>
+            <label>Select your favorite pet:</label><br>
+            <input type="radio" name="pet"> Dog <br>
+            <input type="radio" name="pet"> Cat <br>
+            <input type="radio" name="pet"> Bird <br>
+            <br>
+            <label>Interests (Check all that apply):</label><br>
+            <input type="checkbox"> Coding <br>
+            <input type="checkbox"> Music <br>
+            <input type="checkbox" checked> Travel <br>
+        </div>
+        <hr>
+        <div>
+            <h2>Selection</h2>
+            <label>Choose a Country:</label>
+            <select>
+                <option>United Kingdom</option>
+                <option>Egypt</option>
+                <option>USA</option>
+            </select>
+        </div>
+        <hr>
+        <div>
+            <h2>Comments</h2>
+            <label>Your Comments (Textarea):</label>
+            <br>
+            <textarea rows="5" cols="40"></textarea>
+        </div>
+        <hr>
+        <div>
+            <h2>File Upload</h2>
+            <label>Upload a File:</label>
+            <input type="file">
+        </div>
+        <hr>
+        <div>
+            <h2>Specialized Text Inputs</h2>
+            <label>Search this site:</label>
+            <input type="search">
+            <br><br>
+            <label>Your Website URL:</label>
+            <input type="url" placeholder="https://example.com">
+        </div>
+        <hr>
+        <div>
+            <h2>Date & Time</h2>
+            <label>Date:</label>
+            <input type="date">
+            <br><br>
+            <label>Month:</label>
+            <input type="month">
+            <br><br>
+            <label>Time:</label>
+            <input type="time">
+        </div>
+        <hr>
+        <div>
+            <h2>Datalist (Suggestions)</h2>
+            <label>Choose a Browser:</label>
+            <input list="browsers">
+            <datalist id="browsers">
+            <option value="Chrome">
+            <option value="Firefox">
+            <option value="Safari">
+            <option value="Edge">
+            <option value="Opera">
+        </datalist>
+        <hr>
+        </div>
+        <input type="submit" value="Submit Form">
+        <input type="reset" value="Clear Form">
+    </form>
+
+</html>
